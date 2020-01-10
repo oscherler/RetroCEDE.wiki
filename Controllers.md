@@ -11,8 +11,9 @@
 
 ### Seimitsu LS-32-(01-SC/01-SS/SE/SS)
 
-* Microswitches with levers;
 * Spring harder than on the Sanwa;
+* Microswitches with levers;
+* Various shapes restrictor plates;
 * Standard shaft length: 27.5 mm;
 * Mounting plate thickness: 1.6 mm _(TBC)_;
 * S-Plate offset: _unknown_.
@@ -23,5 +24,9 @@
 * Copy of the Seimitsu LS-32-SE;
 * Hardest spring of the three;
 * Microswitches with levers;
+* Various shapes restrictor plates, unreliable diagonals when both are installed;
+* Standard shaft length: 25 mm _(TBC)_;
+* Long shaft length: 45 mm _(TBC)_;
+* Mounting plate thickness: 1.6 mm _(TBC)_;
 * Lot of play before the actuator engages with the levers;
-* Lot of travel to angage or to switch to opposite direction, especially with long shaft (45 mm) version.
+* Lot of travel to engage or to switch to opposite direction, especially with long shaft (45 mm) version.
