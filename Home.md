@@ -1,1 +1,2 @@
-Welcome to the RetroCEDE wiki!
+* [[Games]]
+* [[Controllers]]
