@@ -9,13 +9,21 @@
 ## Links
 
 * [Progetto EMMA](http://www.progettoemma.net/gioco.php?lang=en&game=rtype)
+* [StrategyWiki](https://strategywiki.org/wiki/R-Type/Getting_Started)
 
 ## Buttons
 
 _To be confirmed._
 
-* **P1 Button ?:** Fire (Top-Left?)
-* **P1 Button ?:** Force (Top-Middle?)
+According to StrategyWiki, Force is on the left, and Fire on the right.
+
+* **P1 Button ?:** Force (Top-Left)
+* **P1 Button ?:** Fire (Top-Middle)
+
+or
+
+* **P1 Button ?:** Force (Bottom-Left)
+* **P1 Button ?:** Fire (Top-Left)
 
 ## DIP Switches
 
