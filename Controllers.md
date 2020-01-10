@@ -4,12 +4,18 @@
 
 * Softest spring of the three;
 * Microswitches without levers;
-* Good square restrictor.
+* Good square restrictor;
+* Standard shaft length: 34 mm;
+* Mounting plate thickness: 1.6 mm;
+* S-Plate offset: 9.1 mm.
 
 ### Seimitsu LS-32-(01-SC/01-SS/SE/SS)
 
 * Microswitches with levers;
 * Spring harder than on the Sanwa;
+* Standard shaft length: 27.5 mm;
+* Mounting plate thickness: 1.6 mm _(TBC)_;
+* S-Plate offset: _unknown_.
 * No play before the actuator engages with the levers, which means the supposed benefit of the levers (to feel when you are about to engage the stick, according to [The Electric Undeground](https://www.youtube.com/watch?v=-RZLi4gae0M) is not really relevant.
 
 ### Zippy
