@@ -16,6 +16,8 @@
 
 ## DIP Switches
 
+_To be confirmed._
+
 * **Lives:** 3
 * **Difficulty:** Normal
 * **Enemy’s Bullet Speed:** Slow
