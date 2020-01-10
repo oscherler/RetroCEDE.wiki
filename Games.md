@@ -1,3 +1,11 @@
+## Favourites
+
+* [[Gradius]]
+* [[R-Type]]
+* [[Raiden]]
+* [[Shinobi]]
+* [[Twin Cobra]]
+
 ## MAME
 
 * [[Donkey Kong]]
