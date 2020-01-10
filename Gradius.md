@@ -4,6 +4,10 @@
 * **ROM Name:** `gradius.zip`
 * **Parent ROM:** `nemesis.zip`
 
+## Links
+
+* [Progetto EMMA](http://www.progettoemma.net/gioco.php?lang=en&game=gradius)
+
 ## Buttons
 
 * **P1 Button 1:** Shot (Top-Left)
