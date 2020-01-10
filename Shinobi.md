@@ -18,5 +18,5 @@
 
 * **Lives:** 3
 * **Difficulty:** Normal
-* ** Enemy’s Bullet Speed:** Slow
-* ** Language:** Japanese
+* **Enemy’s Bullet Speed:** Slow
+* **Language:** Japanese
