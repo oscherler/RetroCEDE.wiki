@@ -1,9 +1,9 @@
 ## ROM
 
 * **Best Version:** Donkey Kong (Japan set 2)
-    * Level order: fixed
-    * No 25m jump bug
-    * Safe ladders: yes
+    * **Level order:** Fixed
+    * **25m Jump Bug:** No
+    * **Safe Ladders:** yes
 * **ROM Name:** `dkongjo.zip`
 * **Parent ROM:** `dkong.zip`
 
