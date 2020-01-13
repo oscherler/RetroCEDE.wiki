@@ -10,9 +10,9 @@
 
 ## Buttons
 
-* **P1 Button 1:** Shot (Top-Left)
-* **P1 Button 2:** Bomb (Top-Middle)
-* **P1 Button 3:** Option (Bottom-Left)
+* **P1 Button 1:** Shot (Top-Middle / Bottom-Middle with Autofire)
+* **P1 Button 2:** Bomb (Top-Right / Bottom-Right with Autofire)
+* **P1 Button 3:** Option (Top-Left)
 
 ## DIP Switches
 
