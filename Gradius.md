@@ -18,4 +18,4 @@
 
 * **Lives:** 3
 * **Bonus Life:** 30k and every 80k
-* **Difficulty:** Normal (== Medium)
+* **Difficulty:** Normal / Medium)
