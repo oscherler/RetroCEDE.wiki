@@ -18,5 +18,5 @@
 * **PS-15** – Standard, Shallow Depth, Snap-In, € 2.50
 * **PSL-30N-5W2** – LED, Screw-In, € 11.70
 
-**Screw-In Panel Thickness:** up to 9 mm
-**Snap-In Panel Thickness:** 2–3 mm
+**Screw-In Panel Thickness:** up to 9 mm  
+**Snap-In Panel Thickness:** 2–3 mm  
