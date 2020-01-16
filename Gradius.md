@@ -22,3 +22,7 @@
 * **Lives:** 3
 * **Bonus Life:** 30k and every 80k
 * **Difficulty:** Normal / Medium
+
+## Remarks
+
+* If you use the stars in the background to position your ship when battling the volcano, be aware that their horizontal position changes when you die during the level.
