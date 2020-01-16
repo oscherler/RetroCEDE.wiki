@@ -15,6 +15,8 @@
 * **P1 Button 2:** Bomb (Top-Right / Bottom-Right with Autofire)
 * **P1 Button 3:** Option (Top-Left)
 
+![Gradius Mapping](https://github.com/oscherler/RetroCEDE/blob/master/wiki/images/mapping/gradius.png)
+
 ## DIP Switches
 
 * **Lives:** 3
