@@ -14,6 +14,8 @@
 * **P1 Button ?:** Jump (Top-Left)
 * **P1 Button ?:** Ninjutsu (Top-Middle)
 
+![Shinobi Mapping](https://github.com/oscherler/RetroCEDE/blob/master/wiki/images/mapping/shinobi.png)
+
 ## DIP Switches
 
 _To be confirmed._
