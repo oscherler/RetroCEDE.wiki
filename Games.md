@@ -37,7 +37,7 @@
 * [[Gradius]]
 * [[Parodius Da]]
 
-### Midway
+### Seibu
 
 * [[Raiden]]
 
