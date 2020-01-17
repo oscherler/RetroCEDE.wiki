@@ -26,6 +26,10 @@
 ## Shmups By Maker
 
 ### Cave
+
+* [[DonPachi]] (skip)
+* [[DoDonPachi]]
+
 ### Irem
 
 * [[R-Type]]
