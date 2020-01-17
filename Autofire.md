@@ -1,3 +1,5 @@
+## Idea
+
 Try using an Arduino Nano to create an autofire similar to the Mad Catz Street Fighter IV Tournament Edition. It needs:
 
 * An input and an output for each button to autofire;
@@ -6,7 +8,7 @@ Try using an Arduino Nano to create an autofire similar to the Mad Catz Street F
 * A way to temporarily disable it (for when you are in the menus);
 * Some means of feedback, like LEDs or a tiny display.
 
-Design:
+## Design
 
 * Add a transistor between the button and the ground;
 * When autofire is disabled, the gate is up and the transistor has no effect;
