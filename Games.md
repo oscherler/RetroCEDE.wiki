@@ -9,12 +9,12 @@
 
 ## Shmup Progression
 
-* Cave – [[DoDonPachi]]
-* Irem – [[R-Type]]
 * Konami – [[Gradius]]
-* Seibu – [[Raiden]]
+* Irem – [[R-Type]]
 * Taito – [[Darius]]
 * Toaplan – [[Twin Cobra]]
+* Seibu – [[Raiden]]
+* Cave – [[DoDonPachi]]
 
 ## MAME
 
