@@ -7,6 +7,15 @@
 * [[Shinobi]]
 * [[Twin Cobra]]
 
+## Shmup Progression
+
+* Cave – [[DoDonPachi]]
+* Irem – [[R-Type]]
+* Konami – [[Gradius]]
+* Seibu – [[Raiden]]
+* Taito – [[Darius]]
+* Toaplan – [[Twin Cobra]]
+
 ## MAME
 
 * [[Darius]]
@@ -22,15 +31,6 @@
 * [[Raiden]]
 * [[Shinobi]]
 * [[Twin Cobra]]
-
-## Shmup Progression
-
-* Cave – [[DoDonPachi]]
-* Irem – [[R-Type]]
-* Konami – [[Gradius]]
-* Seibu – [[Raiden]]
-* Taito – [[Darius]]
-* Toaplan – [[Twin Cobra]]
 
 ## Shmups By Maker
 
