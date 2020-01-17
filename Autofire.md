@@ -1,0 +1,16 @@
+Try using an Arduino Nano to create an autofire similar to the Mad Catz Street Fighter IV Tournament Edition. It needs:
+
+* An input and an output for each button to autofire;
+* A few pre-defined firing speeds (e.g. 30 Hz, 15 Hz, 10 Hz);
+* A button to activate autofire;
+* A way to temporarily disable it (for when you are in the menus);
+* Some means of feedback, like LEDs or a tiny display.
+
+Design:
+
+* Add a transistor between the button and the ground;
+* When autofire is disabled, the gate is up and the transistor has no effect;
+* When autofire is enabled, the gate is modulated by the Arduino;
+* While programming the autofire, set the gate down so the button presses don’t have a parasitic effect in the game or menus;
+* If a display is used, the autofire could let you select from presets saved per game;
+* If the Arduino is connected via USB, scripts in Batocera could enable the presets automatically when the game is launched.
