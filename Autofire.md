@@ -6,11 +6,12 @@ Try using an Arduino Nano to create an autofire similar to the Mad Catz Street F
 * A few pre-defined firing speeds (e.g. 30 Hz, 15 Hz, 10 Hz);
 * A button to activate autofire;
 * A way to temporarily disable it (for when you are in the menus);
-* Some means of feedback, like LEDs or a tiny display.
+* Some means of feedback, like LEDs or a tiny display;
+* Same autofire for both players is sufficient.
 
 ## Design
 
-* Add a transistor between the button and the ground;
+* Add a transistor between the button and the ground, or a bilateral switch (e.g. a 4066 quad bilateral switch);
 * When autofire is disabled, the gate is up and the transistor has no effect;
 * When autofire is enabled, the gate is modulated by the Arduino;
 * While programming the autofire, set the gate down so the button presses don’t have a parasitic effect in the game or menus;
