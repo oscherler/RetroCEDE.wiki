@@ -16,3 +16,7 @@ Try using an Arduino Nano to create an autofire similar to the Mad Catz Street F
 * While programming the autofire, set the gate down so the button presses don’t have a parasitic effect in the game or menus;
 * If a display is used, the autofire could let you select from presets saved per game;
 * If the Arduino is connected via USB, scripts in Batocera could enable the presets automatically when the game is launched.
+
+## Links
+
+* https://atariage.com/forums/topic/249361-schematic-for-a-rapid-fire-turbo-button/
