@@ -1,5 +1,6 @@
 ## Favourites
 
+* [[Darius]]
 * [[Gradius]]
 * [[R-Type]]
 * [[Raiden]]
@@ -8,6 +9,7 @@
 
 ## MAME
 
+* [[Darius]]
 * [[Donkey Kong]]
 * [[Gradius]]
 * [[In the Hunt]]
@@ -19,4 +21,35 @@
 * [[R-Type II]]
 * [[Raiden]]
 * [[Shinobi]]
+* [[Twin Cobra]]
+
+## Shmups By Maker
+
+### Cave
+### Irem
+
+* [[R-Type]]
+* [[R-Type II]]
+* [[In the Hunt]]
+
+### Konami
+
+* [[Gradius]]
+* [[Parodius Da]]
+
+### Midway
+
+* [[Raiden]]
+
+### SNK
+
+* [[Last Resort]]
+* [[Pulstar]]
+
+### Taito
+
+* [[Darius]]
+
+### Toaplan
+
 * [[Twin Cobra]]
