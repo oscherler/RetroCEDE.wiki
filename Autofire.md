@@ -20,3 +20,8 @@ Try using an Arduino Nano to create an autofire similar to the Mad Catz Street F
 ## Links
 
 * https://atariage.com/forums/topic/249361-schematic-for-a-rapid-fire-turbo-button/
+* https://forums.arcade-museum.com/showthread.php?t=417225
+* https://forum.arcadeotaku.com/viewtopic.php?f=3&t=8628
+* https://shmups.system11.org/viewtopic.php?f=6&t=16211&sid=d6eac3be8a851af19f8755ce397a8c1e&start=0
+* https://www.youtube.com/watch?v=DOF_CZoSF5g
+* https://www.youtube.com/watch?v=wbAcy5VHcTc
