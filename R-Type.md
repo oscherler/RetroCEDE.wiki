@@ -17,13 +17,17 @@ _To be confirmed._
 
 According to StrategyWiki, Force is on the left, and Fire on the right.
 
-* **P1 Button ?:** Force (Top-Left)
-* **P1 Button ?:** Fire (Top-Middle)
+* **P1 Button 1:** Fire (Top-Middle)
+* **P1 Button 2:** Force (Top-Left)
+* **P1 Button 3:** ???
+* **P1 Button 4:** ???
 
 or
 
-* **P1 Button ?:** Force (Bottom-Left)
-* **P1 Button ?:** Fire (Top-Left)
+* **P1 Button 1:** Fire (Top-Left)
+* **P1 Button 2:** Force (Bottom-Left)
+* **P1 Button 3:** ???
+* **P1 Button 4:** ???
 
 ## DIP Switches
 
