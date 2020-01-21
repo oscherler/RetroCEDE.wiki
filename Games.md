@@ -29,6 +29,7 @@
 * [[R-Type]]
 * [[R-Type II]]
 * [[Raiden]]
+* [[Salamander]]
 * [[Shinobi]]
 * [[Twin Cobra]]
 
@@ -48,6 +49,7 @@
 ### Konami
 
 * [[Gradius]]
+* [[Salamander]]
 * [[Parodius Da]]
 
 ### Seibu
