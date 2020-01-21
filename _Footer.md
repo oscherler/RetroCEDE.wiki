@@ -1,1 +1,1 @@
-[[Games]] • [[High Scores]]
+[[Home]] • [[Games]] • [[High Scores]]
