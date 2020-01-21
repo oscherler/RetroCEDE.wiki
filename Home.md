@@ -1,4 +1,5 @@
 * [[Games]]
 * [[High Scores]]
 * [[Controllers]]
+* [[Batocera]]
 * [[Links]]
