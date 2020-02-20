@@ -20,7 +20,7 @@ mame.retroarch.input_poll_type_behavior="0" # Early
 
 ## Setting the Shader Per-System
 
-If you want the `crt-pi.glslp` shader to be applied to all MAME games, you can create folder `share/shaders`, create a file called `crt-pi.glslp` in there with this content (it’s a copy of `/usr/share/batocera/shaders/crt/shaders/crt-pi.glsl` with the paths made absolute (`/usr/share/batocera/shaders/crt/shaders/crt-pi.glsl`) instead of relative (`shaders/crt-pi.glsl`)):
+If you want the `crt-pi.glslp` shader to be applied to all MAME games, you can create folder `share/shaders`, create a file called `crt-pi.glslp` in there with this content (it’s a copy of `/usr/share/batocera/shaders/crt/shaders/crt-pi.glsl`, that you have to get through SSH, with the paths made absolute (`/usr/share/batocera/shaders/crt/shaders/crt-pi.glsl`) instead of relative (`shaders/crt-pi.glsl`)):
 
 ```
 shaders = "1"
