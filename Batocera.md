@@ -6,7 +6,9 @@
 
 * If you make some changes in the Retroarch settings through the menus, then go to *Configuration File -> Save New Configuration*, it will create a file called `mame078plus_libretro.cfg` (assuming you’re in the MAME core) in `share/system/.config/retroarch/config` (the `.config` folder is hidden). Search there for the options you changed, e.g. `video_threaded = "false"` and `input_poll_type_behavior = "0"`, prefix them with `mame.retroarch.` (or another system name, like `gb` or `nes`,) and add them to `batocera.conf`.
 
-* For settings you want for all systems, you can add them to `share/system/configs/retroarch/retroarchcustom.cfg`. A few of those are overridden by Batocera at each game launch, but most aren’t. A nice one to set there is `rgui_show_start_screen = "false"`, to get rid of the “Welcome to Retroarch” message every time you open the menu.
+* For settings you want for all systems, you can add them to `share/system/configs/retroarch/retroarchcustom.cfg`. A few of those are overridden by Batocera at each game launch, but most aren’t. A nice one to set there is `rgui_show_start_screen = "false"`, to get rid of the “Welcome to Retroarch” message every time you open the menu;
+
+* Every per-system setting set like this in `batocera.conf` can also be set per-game. Instead of the `mame.retroarch.`, use `mame["gradius.zip"].retroarch.`, where the name inside the brackets and quotes is the file name of the ROM.
 
 ## Reducing Lag in MAME
 
@@ -37,6 +39,12 @@ and in `batocera.conf`, add the following line:
 
 ```
 mame-renderer.shader=crt-pi
+```
+
+To set a shader for a particular game, use:
+
+```
+mame["gradius.zip"]-renderer.shader=crt-pi
 ```
 
 ## To Do
